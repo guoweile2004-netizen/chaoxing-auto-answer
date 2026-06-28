@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Platform: Claude Code](https://img.shields.io/badge/Platform-Claude%20Code-blue)](https://claude.ai/code)
 [![Playwright MCP](https://img.shields.io/badge/Driver-Playwright%20MCP-green)]()
+[![GitHub Repo](https://img.shields.io/badge/GitHub-guoweile2004--netizen%2Fchaoxing--auto--answer-black?logo=github)](https://github.com/guoweile2004-netizen/chaoxing-auto-answer)
 
 一个用于 **Claude Code** 的 Skill，自动化完成 [超星学习通](https://mooc1.chaoxing.com)（Chaoxing）平台的章节测验、随堂练习、作业和考试。通过 Playwright MCP 操控浏览器，模拟真实用户操作，**突破反自动化检测**。
 
